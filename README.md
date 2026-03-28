@@ -3,7 +3,7 @@
 **Version 1.0**
 **Developed by Utomo Pratama (CCS Lab — LEMIGAS)**
 
-> **Live Demo:** [Open CCS Compliance Navigator](https://utomo-pratama.github.io/Yccs-compliance-app/index.html) 
+> **Live Demo:** [Open CCS Compliance Navigator](https://utomo-pratama.github.io/ccs-compliance-app/index.html) 
 
 | | |
 |---|---|
